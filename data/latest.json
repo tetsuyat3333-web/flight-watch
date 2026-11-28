@@ -1,5 +1,5 @@
 {
- "t": "2026-11-28T11:39:02+00:00",
+ "t": "2026-11-28T19:57:25+00:00",
  "config": {
   "from": [
    "FRA",
@@ -187,6 +187,25 @@
    ]
   },
   {
+   "price": 1240,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 08:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1270,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1392",
+    "AY 73"
+   ]
+  },
+  {
    "price": 1247,
    "airlines": [
     "Cathay Pacific"
@@ -203,25 +222,6 @@
    "flight_numbers": [
     "CX 288",
     "CX 526"
-   ]
-  },
-  {
-   "price": 1250,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 08:55",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1270,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1392",
-    "AY 73"
    ]
   },
   {
