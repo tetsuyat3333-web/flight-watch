@@ -1,5 +1,5 @@
 {
- "t": "2026-11-29T11:50:29+00:00",
+ "t": "2026-11-29T20:27:08+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,26 +21,26 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1060,
+  "price": 1045,
   "airlines": [
    "Etihad"
   ],
   "stops": 1,
   "dep_airport": "FRA",
-  "dep_time": "2027-07-25 15:50",
+  "dep_time": "2027-07-25 21:55",
   "arr_airport": "NRT",
   "arr_time": "2027-07-27 12:45",
-  "duration_min": 2275,
+  "duration_min": 1910,
   "layovers": [
    "AUH"
   ],
   "flight_numbers": [
-   "EY 120",
+   "EY 124",
    "EY 800"
   ]
  },
  "nonstop": {
-  "price": 1210,
+  "price": 1209,
   "airlines": [
    "JAL"
   ],
@@ -56,26 +56,26 @@
   ]
  },
  "home": {
-  "price": 1060,
+  "price": 1045,
   "airlines": [
    "Etihad"
   ],
   "stops": 1,
   "dep_airport": "FRA",
-  "dep_time": "2027-07-25 15:50",
+  "dep_time": "2027-07-25 21:55",
   "arr_airport": "NRT",
   "arr_time": "2027-07-27 12:45",
-  "duration_min": 2275,
+  "duration_min": 1910,
   "layovers": [
    "AUH"
   ],
   "flight_numbers": [
-   "EY 120",
+   "EY 124",
    "EY 800"
   ]
  },
  "home_nonstop": {
-  "price": 1210,
+  "price": 1209,
   "airlines": [
    "JAL"
   ],
@@ -92,21 +92,21 @@
  },
  "flights": [
   {
-   "price": 1060,
+   "price": 1045,
    "airlines": [
     "Etihad"
    ],
    "stops": 1,
    "dep_airport": "FRA",
-   "dep_time": "2027-07-25 15:50",
+   "dep_time": "2027-07-25 21:55",
    "arr_airport": "NRT",
    "arr_time": "2027-07-27 12:45",
-   "duration_min": 2275,
+   "duration_min": 1910,
    "layovers": [
     "AUH"
    ],
    "flight_numbers": [
-    "EY 120",
+    "EY 124",
     "EY 800"
    ]
   },
@@ -130,64 +130,7 @@
    ]
   },
   {
-   "price": 1136,
-   "airlines": [
-    "British Airways"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 07:30",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 07:00",
-   "duration_min": 990,
-   "layovers": [
-    "LHR"
-   ],
-   "flight_numbers": [
-    "BA 925",
-    "BA 7"
-   ]
-  },
-  {
-   "price": 1182,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 08:55",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1270,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1392",
-    "AY 73"
-   ]
-  },
-  {
-   "price": 1205,
-   "airlines": [
-    "Etihad"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 10:25",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 12:45",
-   "duration_min": 1160,
-   "layovers": [
-    "AUH"
-   ],
-   "flight_numbers": [
-    "EY 44",
-    "EY 800"
-   ]
-  },
-  {
-   "price": 1210,
+   "price": 1209,
    "airlines": [
     "JAL"
    ],
@@ -203,22 +146,44 @@
    ]
   },
   {
-   "price": 1237,
+   "price": 1234,
    "airlines": [
-    "Air China"
+    "Finnair",
+    "JAL"
    ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 14:15",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 14:30",
-   "duration_min": 1035,
+   "stops": 2,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 18:45",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:30",
+   "duration_min": 1905,
    "layovers": [
-    "PEK"
+    "HEL",
+    "NGO"
    ],
    "flight_numbers": [
-    "CA 966",
-    "CA 133"
+    "AY 1396",
+    "AY 79",
+    "JL 3082"
+   ]
+  },
+  {
+   "price": 1250,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 08:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1270,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1392",
+    "AY 73"
    ]
   },
   {
@@ -238,6 +203,25 @@
    "flight_numbers": [
     "AY 1302",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1361,
+   "airlines": [
+    "British Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 07:30",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:00",
+   "duration_min": 990,
+   "layovers": [
+    "LHR"
+   ],
+   "flight_numbers": [
+    "BA 925",
+    "BA 7"
    ]
   },
   {
