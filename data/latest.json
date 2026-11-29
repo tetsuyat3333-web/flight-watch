@@ -1,5 +1,5 @@
 {
- "t": "2026-11-28T19:57:25+00:00",
+ "t": "2026-11-29T02:01:59+00:00",
  "config": {
   "from": [
    "FRA",
@@ -130,6 +130,44 @@
    ]
   },
   {
+   "price": 1094,
+   "airlines": [
+    "British Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 21:15",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-27 07:00",
+   "duration_min": 1605,
+   "layovers": [
+    "LHR"
+   ],
+   "flight_numbers": [
+    "BA 443",
+    "BA 7"
+   ]
+  },
+  {
+   "price": 1179,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 08:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1270,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1392",
+    "AY 73"
+   ]
+  },
+  {
    "price": 1205,
    "airlines": [
     "Etihad"
@@ -165,67 +203,7 @@
    ]
   },
   {
-   "price": 1217,
-   "airlines": [
-    "Finnair",
-    "JAL"
-   ],
-   "stops": 2,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 18:45",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:30",
-   "duration_min": 1905,
-   "layovers": [
-    "HEL",
-    "NGO"
-   ],
-   "flight_numbers": [
-    "AY 1396",
-    "AY 79",
-    "JL 3082"
-   ]
-  },
-  {
-   "price": 1240,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 08:55",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1270,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1392",
-    "AY 73"
-   ]
-  },
-  {
-   "price": 1247,
-   "airlines": [
-    "Cathay Pacific"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 13:40",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:40",
-   "duration_min": 1020,
-   "layovers": [
-    "HKG"
-   ],
-   "flight_numbers": [
-    "CX 288",
-    "CX 526"
-   ]
-  },
-  {
-   "price": 1295,
+   "price": 1269,
    "airlines": [
     "Finnair"
    ],
@@ -241,26 +219,6 @@
    "flight_numbers": [
     "AY 1302",
     "AY 73"
-   ]
-  },
-  {
-   "price": 1348,
-   "airlines": [
-    "Lufthansa",
-    "ANA"
-   ],
-   "stops": 1,
-   "dep_airport": "BRE",
-   "dep_time": "2027-07-25 06:10",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 06:55",
-   "duration_min": 1065,
-   "layovers": [
-    "MUC"
-   ],
-   "flight_numbers": [
-    "LH 2199",
-    "NH 218"
    ]
   },
   {
