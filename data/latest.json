@@ -1,5 +1,5 @@
 {
- "t": "2026-12-01T05:45:58+00:00",
+ "t": "2026-12-02T02:11:37+00:00",
  "config": {
   "from": [
    "FRA",
@@ -40,7 +40,7 @@
   ]
  },
  "nonstop": {
-  "price": 1210,
+  "price": 1211,
   "airlines": [
    "JAL"
   ],
@@ -56,7 +56,7 @@
   ]
  },
  "home": {
-  "price": 1210,
+  "price": 1211,
   "airlines": [
    "JAL"
   ],
@@ -72,7 +72,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1210,
+  "price": 1211,
   "airlines": [
    "JAL"
   ],
@@ -127,7 +127,7 @@
    ]
   },
   {
-   "price": 1210,
+   "price": 1211,
    "airlines": [
     "JAL"
    ],
@@ -140,47 +140,6 @@
    "layovers": [],
    "flight_numbers": [
     "JL 408"
-   ]
-  },
-  {
-   "price": 1231,
-   "airlines": [
-    "Finnair",
-    "JAL"
-   ],
-   "stops": 2,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 11:30",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:30",
-   "duration_min": 2340,
-   "layovers": [
-    "HEL",
-    "NGO"
-   ],
-   "flight_numbers": [
-    "AY 1412",
-    "AY 79",
-    "JL 3082"
-   ]
-  },
-  {
-   "price": 1238,
-   "airlines": [
-    "Cathay Pacific"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 13:40",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:40",
-   "duration_min": 1020,
-   "layovers": [
-    "HKG"
-   ],
-   "flight_numbers": [
-    "CX 288",
-    "CX 526"
    ]
   },
   {
@@ -241,7 +200,7 @@
    ]
   },
   {
-   "price": 1596,
+   "price": 1585,
    "airlines": [
     "KLM"
    ],
@@ -257,7 +216,7 @@
    ]
   },
   {
-   "price": 1632,
+   "price": 1628,
    "airlines": [
     "Lufthansa"
    ],
@@ -273,7 +232,7 @@
    ]
   },
   {
-   "price": 1852,
+   "price": 1760,
    "airlines": [
     "ANA"
    ],
