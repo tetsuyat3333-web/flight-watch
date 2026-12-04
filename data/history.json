@@ -2462,5 +2462,9 @@
  {
   "t": "2026-12-04T14:43:54+00:00",
   "error": "Google Flights hasn't returned any results for this query."
+ },
+ {
+  "t": "2026-12-04T22:28:32+00:00",
+  "error": "Google Flights hasn't returned any results for this query."
  }
 ]
