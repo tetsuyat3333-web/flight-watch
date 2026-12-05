@@ -2470,5 +2470,86 @@
  {
   "t": "2026-12-05T07:37:13+00:00",
   "error": "Google Flights hasn't returned any results for this query."
+ },
+ {
+  "t": "2026-12-05T17:55:37+00:00",
+  "best": {
+   "price": 1191,
+   "airlines": [
+    "Finnair",
+    "JAL"
+   ],
+   "stops": 2,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:30",
+   "duration_min": 2340,
+   "layovers": [
+    "HEL",
+    "NGO"
+   ],
+   "flight_numbers": [
+    "AY 1412",
+    "AY 79",
+    "JL 3082"
+   ]
+  },
+  "nonstop": {
+   "price": 1211,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "home": {
+   "price": 1191,
+   "airlines": [
+    "Finnair",
+    "JAL"
+   ],
+   "stops": 2,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:30",
+   "duration_min": 2340,
+   "layovers": [
+    "HEL",
+    "NGO"
+   ],
+   "flight_numbers": [
+    "AY 1412",
+    "AY 79",
+    "JL 3082"
+   ]
+  },
+  "home_nonstop": {
+   "price": 1211,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "price_level": null,
+  "typical_range": null
  }
 ]
