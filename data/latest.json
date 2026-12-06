@@ -1,5 +1,5 @@
 {
- "t": "2026-12-05T17:55:37+00:00",
+ "t": "2026-12-06T17:49:58+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1191,
+  "price": 1192,
   "airlines": [
    "Finnair",
    "JAL"
@@ -59,7 +59,7 @@
   ]
  },
  "home": {
-  "price": 1191,
+  "price": 1192,
   "airlines": [
    "Finnair",
    "JAL"
@@ -98,7 +98,7 @@
  },
  "flights": [
   {
-   "price": 1191,
+   "price": 1192,
    "airlines": [
     "Finnair",
     "JAL"
@@ -248,6 +248,25 @@
    "flight_numbers": [
     "BA 925",
     "BA 7"
+   ]
+  },
+  {
+   "price": 1318,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 21:15",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 22:20",
+   "duration_min": 1085,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 58",
+    "EK 312"
    ]
   },
   {
