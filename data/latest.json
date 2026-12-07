@@ -1,5 +1,5 @@
 {
- "t": "2026-12-07T00:10:06+00:00",
+ "t": "2026-12-07T07:58:45+00:00",
  "config": {
   "from": [
    "FRA",
@@ -288,38 +288,23 @@
    ]
   },
   {
-   "price": 1319,
+   "price": 1360,
    "airlines": [
-    "Emirates"
+    "Austrian",
+    "ANA"
    ],
    "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 21:15",
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 09:10",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 22:20",
-   "duration_min": 1085,
+   "arr_time": "2027-07-26 06:55",
+   "duration_min": 885,
    "layovers": [
-    "DXB"
+    "VIE"
    ],
    "flight_numbers": [
-    "EK 58",
-    "EK 312"
-   ]
-  },
-  {
-   "price": 1590,
-   "airlines": [
-    "KLM"
-   ],
-   "stops": 0,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 14:00",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 10:25",
-   "duration_min": 805,
-   "layovers": [],
-   "flight_numbers": [
-    "KL 861"
+    "OS 202",
+    "NH 206"
    ]
   },
   {
@@ -339,7 +324,23 @@
    ]
   },
   {
-   "price": 1852,
+   "price": 1674,
+   "airlines": [
+    "KLM"
+   ],
+   "stops": 0,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 14:00",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 10:25",
+   "duration_min": 805,
+   "layovers": [],
+   "flight_numbers": [
+    "KL 861"
+   ]
+  },
+  {
+   "price": 1742,
    "airlines": [
     "ANA"
    ],
@@ -355,7 +356,7 @@
    ]
   },
   {
-   "price": 1866,
+   "price": 1860,
    "airlines": [
     "ANA"
    ],
@@ -371,7 +372,7 @@
    ]
   },
   {
-   "price": 1868,
+   "price": 1862,
    "airlines": [
     "Lufthansa"
    ],
@@ -387,6 +388,6 @@
    ]
   }
  ],
- "excluded_self_transfer": 2,
+ "excluded_self_transfer": 1,
  "price_insights": {}
 }
