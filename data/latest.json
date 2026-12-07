@@ -1,5 +1,5 @@
 {
- "t": "2026-12-07T07:58:45+00:00",
+ "t": "2026-12-07T22:47:44+00:00",
  "config": {
   "from": [
    "FRA",
@@ -269,7 +269,7 @@
    ]
   },
   {
-   "price": 1308,
+   "price": 1296,
    "airlines": [
     "Finnair"
    ],
@@ -288,23 +288,22 @@
    ]
   },
   {
-   "price": 1360,
+   "price": 1424,
    "airlines": [
-    "Austrian",
-    "ANA"
+    "ITA"
    ],
    "stops": 1,
    "dep_airport": "FRA",
-   "dep_time": "2027-07-25 09:10",
+   "dep_time": "2027-07-25 11:40",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 06:55",
-   "duration_min": 885,
+   "arr_time": "2027-07-26 10:25",
+   "duration_min": 945,
    "layovers": [
-    "VIE"
+    "FCO"
    ],
    "flight_numbers": [
-    "OS 202",
-    "NH 206"
+    "AZ 403",
+    "AZ 792"
    ]
   },
   {
@@ -340,7 +339,7 @@
    ]
   },
   {
-   "price": 1742,
+   "price": 1852,
    "airlines": [
     "ANA"
    ],
@@ -356,7 +355,7 @@
    ]
   },
   {
-   "price": 1860,
+   "price": 1866,
    "airlines": [
     "ANA"
    ],
@@ -372,7 +371,7 @@
    ]
   },
   {
-   "price": 1862,
+   "price": 1868,
    "airlines": [
     "Lufthansa"
    ],
