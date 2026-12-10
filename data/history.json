@@ -2952,5 +2952,84 @@
   },
   "price_level": null,
   "typical_range": null
+ },
+ {
+  "t": "2026-12-10T02:56:44+00:00",
+  "best": {
+   "price": 1056,
+   "airlines": [
+    "Air Astana"
+   ],
+   "stops": 2,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 18:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
+   "layovers": [
+    "NQZ",
+    "ALA"
+   ],
+   "flight_numbers": [
+    "KC 922",
+    "KC 652",
+    "KC 171"
+   ]
+  },
+  "nonstop": {
+   "price": 1271,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "home": {
+   "price": 1056,
+   "airlines": [
+    "Air Astana"
+   ],
+   "stops": 2,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 18:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
+   "layovers": [
+    "NQZ",
+    "ALA"
+   ],
+   "flight_numbers": [
+    "KC 922",
+    "KC 652",
+    "KC 171"
+   ]
+  },
+  "home_nonstop": {
+   "price": 1271,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "price_level": null,
+  "typical_range": null
  }
 ]
