@@ -3115,5 +3115,89 @@
    "message": "New lowest overall fare: €1044 (previous low €1045) — FRA→NRT, Etihad, 1 stop(s)",
    "click": "https://www.skyscanner.de/transport/flights/fra/tyoa/270725/270813/?adultsv2=1&cabinclass=economy&rtn=1"
   }
+ },
+ {
+  "t": "2026-12-12T02:25:17+00:00",
+  "best": {
+   "price": 951,
+   "airlines": [
+    "Air Astana"
+   ],
+   "stops": 2,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 18:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
+   "layovers": [
+    "NQZ",
+    "ALA"
+   ],
+   "flight_numbers": [
+    "KC 922",
+    "KC 652",
+    "KC 171"
+   ]
+  },
+  "nonstop": {
+   "price": 1272,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "home": {
+   "price": 951,
+   "airlines": [
+    "Air Astana"
+   ],
+   "stops": 2,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 18:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
+   "layovers": [
+    "NQZ",
+    "ALA"
+   ],
+   "flight_numbers": [
+    "KC 922",
+    "KC 652",
+    "KC 171"
+   ]
+  },
+  "home_nonstop": {
+   "price": 1272,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "price_level": null,
+  "typical_range": null,
+  "notify": {
+   "title": "✈️ FRA⇄Tokyo fare drop!",
+   "message": "New lowest overall fare: €951 (previous low €1044) — FRA→NRT, Air Astana, 2 stop(s)",
+   "click": "https://www.skyscanner.de/transport/flights/fra/tyoa/270725/270813/?adultsv2=1&cabinclass=economy&rtn=1"
+  }
  }
 ]
