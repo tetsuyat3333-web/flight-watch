@@ -3513,5 +3513,9 @@
   },
   "price_level": null,
   "typical_range": null
+ },
+ {
+  "t": "2026-12-16T08:29:51+00:00",
+  "error": "Google Flights hasn't returned any results for this query."
  }
 ]
