@@ -1,5 +1,5 @@
 {
- "t": "2026-12-17T21:59:28+00:00",
+ "t": "2026-12-18T05:12:52+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,24 +21,23 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1059,
+  "price": 1233,
   "airlines": [
-   "Air Astana"
+   "Eurowings",
+   "Austrian"
   ],
-  "stops": 2,
-  "dep_airport": "FRA",
-  "dep_time": "2027-07-25 18:30",
+  "stops": 1,
+  "dep_airport": "CGN",
+  "dep_time": "2027-07-25 13:35",
   "arr_airport": "NRT",
-  "arr_time": "2027-07-27 09:25",
-  "duration_min": 1915,
+  "arr_time": "2027-07-27 08:50",
+  "duration_min": 2175,
   "layovers": [
-   "NQZ",
-   "ALA"
+   "VIE"
   ],
   "flight_numbers": [
-   "KC 922",
-   "KC 652",
-   "KC 171"
+   "EW 754",
+   "OS 25"
   ]
  },
  "nonstop": {
@@ -58,24 +57,25 @@
   ]
  },
  "home": {
-  "price": 1059,
+  "price": 1233,
   "airlines": [
-   "Air Astana"
+   "Finnair",
+   "JAL"
   ],
   "stops": 2,
   "dep_airport": "FRA",
-  "dep_time": "2027-07-25 18:30",
+  "dep_time": "2027-07-25 11:30",
   "arr_airport": "NRT",
-  "arr_time": "2027-07-27 09:25",
-  "duration_min": 1915,
+  "arr_time": "2027-07-27 09:30",
+  "duration_min": 2340,
   "layovers": [
-   "NQZ",
-   "ALA"
+   "HEL",
+   "NGO"
   ],
   "flight_numbers": [
-   "KC 922",
-   "KC 652",
-   "KC 171"
+   "AY 1412",
+   "AY 79",
+   "JL 3082"
   ]
  },
  "home_nonstop": {
@@ -96,66 +96,23 @@
  },
  "flights": [
   {
-   "price": 1059,
+   "price": 1233,
    "airlines": [
-    "Air Astana"
+    "Eurowings",
+    "Austrian"
    ],
-   "stops": 2,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 18:30",
+   "stops": 1,
+   "dep_airport": "CGN",
+   "dep_time": "2027-07-25 13:35",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:25",
-   "duration_min": 1915,
+   "arr_time": "2027-07-27 08:50",
+   "duration_min": 2175,
    "layovers": [
-    "NQZ",
-    "ALA"
+    "VIE"
    ],
    "flight_numbers": [
-    "KC 922",
-    "KC 652",
-    "KC 171"
-   ]
-  },
-  {
-   "price": 1059,
-   "airlines": [
-    "Air Astana"
-   ],
-   "stops": 2,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 18:30",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:25",
-   "duration_min": 1915,
-   "layovers": [
-    "NQZ",
-    "ALA"
-   ],
-   "flight_numbers": [
-    "KC 922",
-    "KC 852",
-    "KC 171"
-   ]
-  },
-  {
-   "price": 1059,
-   "airlines": [
-    "Air Astana"
-   ],
-   "stops": 2,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 18:30",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:25",
-   "duration_min": 1915,
-   "layovers": [
-    "NQZ",
-    "ALA"
-   ],
-   "flight_numbers": [
-    "KC 922",
-    "KC 952",
-    "KC 171"
+    "EW 754",
+    "OS 25"
    ]
   },
   {
@@ -346,7 +303,7 @@
    ]
   },
   {
-   "price": 1694,
+   "price": 1678,
    "airlines": [
     "KLM"
    ],
@@ -362,7 +319,7 @@
    ]
   },
   {
-   "price": 1806,
+   "price": 1807,
    "airlines": [
     "Lufthansa"
    ],
@@ -378,7 +335,7 @@
    ]
   },
   {
-   "price": 1806,
+   "price": 1807,
    "airlines": [
     "ANA"
    ],
