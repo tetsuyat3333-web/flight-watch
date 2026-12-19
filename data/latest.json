@@ -1,5 +1,5 @@
 {
- "t": "2026-12-19T14:57:36+00:00",
+ "t": "2026-12-19T19:05:46+00:00",
  "config": {
   "from": [
    "FRA",
@@ -29,8 +29,8 @@
   "dep_airport": "FRA",
   "dep_time": "2027-07-25 18:30",
   "arr_airport": "NRT",
-  "arr_time": "2027-07-27 09:10",
-  "duration_min": 1900,
+  "arr_time": "2027-07-27 09:25",
+  "duration_min": 1915,
   "layovers": [
    "NQZ",
    "ALA"
@@ -66,8 +66,8 @@
   "dep_airport": "FRA",
   "dep_time": "2027-07-25 18:30",
   "arr_airport": "NRT",
-  "arr_time": "2027-07-27 09:10",
-  "duration_min": 1900,
+  "arr_time": "2027-07-27 09:25",
+  "duration_min": 1915,
   "layovers": [
    "NQZ",
    "ALA"
@@ -104,8 +104,8 @@
    "dep_airport": "FRA",
    "dep_time": "2027-07-25 18:30",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:10",
-   "duration_min": 1900,
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
    "layovers": [
     "NQZ",
     "ALA"
@@ -125,8 +125,8 @@
    "dep_airport": "FRA",
    "dep_time": "2027-07-25 18:30",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:10",
-   "duration_min": 1900,
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
    "layovers": [
     "NQZ",
     "ALA"
@@ -146,8 +146,8 @@
    "dep_airport": "FRA",
    "dep_time": "2027-07-25 18:30",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:10",
-   "duration_min": 1900,
+   "arr_time": "2027-07-27 09:25",
+   "duration_min": 1915,
    "layovers": [
     "NQZ",
     "ALA"
@@ -292,7 +292,7 @@
    ]
   },
   {
-   "price": 1393,
+   "price": 1396,
    "airlines": [
     "Finnair"
    ],
