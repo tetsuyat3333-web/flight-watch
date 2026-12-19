@@ -1,5 +1,5 @@
 {
- "t": "2026-12-19T09:05:52+00:00",
+ "t": "2026-12-19T14:57:36+00:00",
  "config": {
   "from": [
    "FRA",
@@ -159,98 +159,44 @@
    ]
   },
   {
-   "price": 1214,
+   "price": 1233,
    "airlines": [
-    "Air China"
+    "Finnair",
+    "JAL"
    ],
-   "stops": 1,
+   "stops": 2,
    "dep_airport": "FRA",
-   "dep_time": "2027-07-25 19:50",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 21:30",
-   "duration_min": 1120,
+   "dep_time": "2027-07-25 11:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-27 09:30",
+   "duration_min": 2340,
    "layovers": [
-    "PEK"
+    "HEL",
+    "NGO"
    ],
    "flight_numbers": [
-    "CA 932",
-    "CA 183"
+    "AY 1412",
+    "AY 79",
+    "JL 3082"
    ]
   },
   {
-   "price": 1216,
+   "price": 1280,
    "airlines": [
-    "Air China"
+    "Qatar Airways"
    ],
    "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 19:50",
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 20:00",
-   "duration_min": 1030,
+   "arr_time": "2027-07-26 23:55",
+   "duration_min": 1530,
    "layovers": [
-    "PEK"
+    "DOH"
    ],
    "flight_numbers": [
-    "CA 932",
-    "CA 421"
-   ]
-  },
-  {
-   "price": 1237,
-   "airlines": [
-    "Air China"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 19:50",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 17:30",
-   "duration_min": 880,
-   "layovers": [
-    "PEK"
-   ],
-   "flight_numbers": [
-    "CA 932",
-    "CA 167"
-   ]
-  },
-  {
-   "price": 1237,
-   "airlines": [
-    "Air China"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 14:15",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 14:30",
-   "duration_min": 1035,
-   "layovers": [
-    "PEK"
-   ],
-   "flight_numbers": [
-    "CA 966",
-    "CA 133"
-   ]
-  },
-  {
-   "price": 1304,
-   "airlines": [
-    "Air China"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 14:15",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 12:25",
-   "duration_min": 910,
-   "layovers": [
-    "PEK"
-   ],
-   "flight_numbers": [
-    "CA 966",
-    "CA 181"
+    "QR 86",
+    "QR 812"
    ]
   },
   {
@@ -273,6 +219,44 @@
    ]
   },
   {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 56",
+    "EK 318"
+   ]
+  },
+  {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 21:15",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 22:20",
+   "duration_min": 1085,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 58",
+    "EK 312"
+   ]
+  },
+  {
    "price": 1321,
    "airlines": [
     "JAL"
@@ -286,6 +270,63 @@
    "layovers": [],
    "flight_numbers": [
     "JL 408"
+   ]
+  },
+  {
+   "price": 1335,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1115,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1412",
+    "AY 73"
+   ]
+  },
+  {
+   "price": 1393,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1090,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1302",
+    "AY 73"
+   ]
+  },
+  {
+   "price": 1434,
+   "airlines": [
+    "Scandinavian Airlines"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 10:25",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:55",
+   "duration_min": 870,
+   "layovers": [
+    "CPH"
+   ],
+   "flight_numbers": [
+    "SK 552",
+    "SK 983"
    ]
   },
   {
@@ -337,7 +378,7 @@
    ]
   },
   {
-   "price": 1900,
+   "price": 1978,
    "airlines": [
     "Lufthansa"
    ],
@@ -353,7 +394,7 @@
    ]
   },
   {
-   "price": 1900,
+   "price": 1978,
    "airlines": [
     "ANA"
    ],
@@ -369,6 +410,6 @@
    ]
   }
  ],
- "excluded_self_transfer": 3,
+ "excluded_self_transfer": 1,
  "price_insights": {}
 }
