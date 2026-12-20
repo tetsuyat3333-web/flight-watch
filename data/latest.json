@@ -1,5 +1,5 @@
 {
- "t": "2026-12-20T04:52:28+00:00",
+ "t": "2026-12-20T12:03:25+00:00",
  "config": {
   "from": [
    "FRA",
@@ -311,25 +311,6 @@
    ]
   },
   {
-   "price": 1396,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 11:55",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1090,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1302",
-    "AY 73"
-   ]
-  },
-  {
    "price": 1434,
    "airlines": [
     "Scandinavian Airlines"
@@ -365,7 +346,7 @@
    ]
   },
   {
-   "price": 1666,
+   "price": 1672,
    "airlines": [
     "KLM"
    ],
@@ -429,6 +410,6 @@
    ]
   }
  ],
- "excluded_self_transfer": 1,
+ "excluded_self_transfer": 2,
  "price_insights": {}
 }
