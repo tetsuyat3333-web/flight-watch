@@ -1,5 +1,5 @@
 {
- "t": "2026-12-20T12:03:25+00:00",
+ "t": "2026-12-20T17:16:37+00:00",
  "config": {
   "from": [
    "FRA",
@@ -156,28 +156,6 @@
     "KC 922",
     "KC 952",
     "KC 171"
-   ]
-  },
-  {
-   "price": 1233,
-   "airlines": [
-    "Finnair",
-    "JAL"
-   ],
-   "stops": 2,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 11:30",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-27 09:30",
-   "duration_min": 2340,
-   "layovers": [
-    "HEL",
-    "NGO"
-   ],
-   "flight_numbers": [
-    "AY 1412",
-    "AY 79",
-    "JL 3082"
    ]
   },
   {
@@ -410,6 +388,6 @@
    ]
   }
  ],
- "excluded_self_transfer": 2,
+ "excluded_self_transfer": 3,
  "price_insights": {}
 }
