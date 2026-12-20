@@ -1,5 +1,5 @@
 {
- "t": "2026-12-19T23:51:40+00:00",
+ "t": "2026-12-20T04:52:28+00:00",
  "config": {
   "from": [
    "FRA",
@@ -42,7 +42,7 @@
   ]
  },
  "nonstop": {
-  "price": 1231,
+  "price": 1321,
   "airlines": [
    "JAL"
   ],
@@ -79,7 +79,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1231,
+  "price": 1321,
   "airlines": [
    "JAL"
   ],
@@ -159,38 +159,25 @@
    ]
   },
   {
-   "price": 1231,
+   "price": 1233,
    "airlines": [
+    "Finnair",
     "JAL"
    ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:10",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 16:15",
-   "duration_min": 785,
-   "layovers": [],
-   "flight_numbers": [
-    "JL 408"
-   ]
-  },
-  {
-   "price": 1245,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
+   "stops": 2,
    "dep_airport": "FRA",
    "dep_time": "2027-07-25 11:30",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1115,
+   "arr_time": "2027-07-27 09:30",
+   "duration_min": 2340,
    "layovers": [
-    "HEL"
+    "HEL",
+    "NGO"
    ],
    "flight_numbers": [
     "AY 1412",
-    "AY 73"
+    "AY 79",
+    "JL 3082"
    ]
   },
   {
@@ -213,6 +200,25 @@
    ]
   },
   {
+   "price": 1282,
+   "airlines": [
+    "China Airlines"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:15",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:15",
+   "duration_min": 1140,
+   "layovers": [
+    "TPE"
+   ],
+   "flight_numbers": [
+    "CI 62",
+    "CI 100"
+   ]
+  },
+  {
    "price": 1319,
    "airlines": [
     "Emirates"
@@ -232,22 +238,76 @@
    ]
   },
   {
-   "price": 1343,
+   "price": 1319,
    "airlines": [
-    "Cathay Pacific"
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 56",
+    "EK 318"
+   ]
+  },
+  {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
    ],
    "stops": 1,
    "dep_airport": "FRA",
-   "dep_time": "2027-07-25 13:40",
+   "dep_time": "2027-07-25 11:00",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:40",
-   "duration_min": 1020,
+   "arr_time": "2027-07-26 13:30",
+   "duration_min": 1170,
    "layovers": [
-    "HKG"
+    "DXB"
    ],
    "flight_numbers": [
-    "CX 288",
-    "CX 526"
+    "EK 44",
+    "EK 320"
+   ]
+  },
+  {
+   "price": 1321,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  {
+   "price": 1335,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1115,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1412",
+    "AY 73"
    ]
   },
   {
