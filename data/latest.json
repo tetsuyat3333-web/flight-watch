@@ -1,5 +1,5 @@
 {
- "t": "2026-12-21T15:00:53+00:00",
+ "t": "2026-12-21T22:35:30+00:00",
  "config": {
   "from": [
    "FRA",
@@ -200,60 +200,22 @@
    ]
   },
   {
-   "price": 1319,
+   "price": 1298,
    "airlines": [
-    "Emirates"
+    "British Airways"
    ],
    "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 15:25",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 17:35",
-   "duration_min": 1150,
-   "layovers": [
-    "DXB"
-   ],
-   "flight_numbers": [
-    "EK 56",
-    "EK 318"
-   ]
-  },
-  {
-   "price": 1319,
-   "airlines": [
-    "Emirates"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 21:15",
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 19:20",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 22:20",
-   "duration_min": 1085,
+   "arr_time": "2027-07-27 07:00",
+   "duration_min": 1720,
    "layovers": [
-    "DXB"
+    "LHR"
    ],
    "flight_numbers": [
-    "EK 58",
-    "EK 312"
-   ]
-  },
-  {
-   "price": 1319,
-   "airlines": [
-    "Emirates"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 22:20",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 22:20",
-   "duration_min": 1020,
-   "layovers": [
-    "DXB"
-   ],
-   "flight_numbers": [
-    "EK 48",
-    "EK 312"
+    "BA 439",
+    "BA 7"
    ]
   },
   {
@@ -292,6 +254,25 @@
    ]
   },
   {
+   "price": 1378,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 22:20",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 22:20",
+   "duration_min": 1020,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 48",
+    "EK 312"
+   ]
+  },
+  {
    "price": 1386,
    "airlines": [
     "Scandinavian Airlines"
@@ -308,6 +289,25 @@
    "flight_numbers": [
     "SK 552",
     "SK 983"
+   ]
+  },
+  {
+   "price": 1393,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1090,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1302",
+    "AY 73"
    ]
   },
   {
@@ -359,7 +359,7 @@
    ]
   },
   {
-   "price": 1978,
+   "price": 1900,
    "airlines": [
     "Lufthansa"
    ],
@@ -375,7 +375,7 @@
    ]
   },
   {
-   "price": 1978,
+   "price": 1900,
    "airlines": [
     "ANA"
    ],
