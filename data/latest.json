@@ -1,5 +1,5 @@
 {
- "t": "2026-12-22T06:38:51+00:00",
+ "t": "2026-12-22T16:41:47+00:00",
  "config": {
   "from": [
    "FRA",
@@ -159,22 +159,22 @@
    ]
   },
   {
-   "price": 1212,
+   "price": 1135,
    "airlines": [
-    "Air China"
+    "China Southern"
    ],
    "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 19:10",
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 21:40",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 21:30",
-   "duration_min": 1160,
+   "arr_time": "2027-07-27 14:00",
+   "duration_min": 2000,
    "layovers": [
     "PKX"
    ],
    "flight_numbers": [
-    "CA 958",
-    "CA 183"
+    "CZ 346",
+    "CZ 647"
    ]
   },
   {
@@ -200,25 +200,6 @@
    ]
   },
   {
-   "price": 1232,
-   "airlines": [
-    "Air China"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 19:50",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 17:30",
-   "duration_min": 880,
-   "layovers": [
-    "PEK"
-   ],
-   "flight_numbers": [
-    "CA 932",
-    "CA 167"
-   ]
-  },
-  {
    "price": 1302,
    "airlines": [
     "Finnair"
@@ -235,25 +216,6 @@
    "flight_numbers": [
     "AY 1392",
     "AY 73"
-   ]
-  },
-  {
-   "price": 1309,
-   "airlines": [
-    "Air China"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 14:15",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 12:25",
-   "duration_min": 910,
-   "layovers": [
-    "PEK"
-   ],
-   "flight_numbers": [
-    "CA 966",
-    "CA 181"
    ]
   },
   {
@@ -330,7 +292,26 @@
    ]
   },
   {
-   "price": 1634,
+   "price": 1391,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1090,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1302",
+    "AY 73"
+   ]
+  },
+  {
+   "price": 1637,
    "airlines": [
     "Lufthansa"
    ],
@@ -346,7 +327,7 @@
    ]
   },
   {
-   "price": 1679,
+   "price": 1673,
    "airlines": [
     "KLM"
    ],
@@ -378,7 +359,7 @@
    ]
   },
   {
-   "price": 1883,
+   "price": 1900,
    "airlines": [
     "ANA"
    ],
@@ -410,6 +391,6 @@
    ]
   }
  ],
- "excluded_self_transfer": 2,
+ "excluded_self_transfer": 1,
  "price_insights": {}
 }
