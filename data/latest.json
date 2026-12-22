@@ -1,5 +1,5 @@
 {
- "t": "2026-12-21T22:35:30+00:00",
+ "t": "2026-12-22T06:38:51+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1061,
+  "price": 1062,
   "airlines": [
    "Air Astana"
   ],
@@ -58,7 +58,7 @@
   ]
  },
  "home": {
-  "price": 1061,
+  "price": 1062,
   "airlines": [
    "Air Astana"
   ],
@@ -96,7 +96,7 @@
  },
  "flights": [
   {
-   "price": 1061,
+   "price": 1062,
    "airlines": [
     "Air Astana"
    ],
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "price": 1061,
+   "price": 1062,
    "airlines": [
     "Air Astana"
    ],
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "price": 1061,
+   "price": 1062,
    "airlines": [
     "Air Astana"
    ],
@@ -159,63 +159,120 @@
    ]
   },
   {
-   "price": 1233,
+   "price": 1212,
+   "airlines": [
+    "Air China"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 19:10",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 21:30",
+   "duration_min": 1160,
+   "layovers": [
+    "PKX"
+   ],
+   "flight_numbers": [
+    "CA 958",
+    "CA 183"
+   ]
+  },
+  {
+   "price": 1213,
    "airlines": [
     "Finnair",
     "JAL"
    ],
    "stops": 2,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 11:30",
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 18:45",
    "arr_airport": "NRT",
    "arr_time": "2027-07-27 09:30",
-   "duration_min": 2340,
+   "duration_min": 1905,
    "layovers": [
     "HEL",
     "NGO"
    ],
    "flight_numbers": [
-    "AY 1412",
+    "AY 1396",
     "AY 79",
     "JL 3082"
    ]
   },
   {
-   "price": 1280,
+   "price": 1232,
    "airlines": [
-    "Qatar Airways"
+    "Air China"
    ],
    "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 15:25",
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 19:50",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 23:55",
-   "duration_min": 1530,
+   "arr_time": "2027-07-26 17:30",
+   "duration_min": 880,
    "layovers": [
-    "DOH"
+    "PEK"
    ],
    "flight_numbers": [
-    "QR 86",
-    "QR 812"
+    "CA 932",
+    "CA 167"
    ]
   },
   {
-   "price": 1298,
+   "price": 1302,
    "airlines": [
-    "British Airways"
+    "Finnair"
    ],
    "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 19:20",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-27 07:00",
-   "duration_min": 1720,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 08:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1270,
    "layovers": [
-    "LHR"
+    "HEL"
    ],
    "flight_numbers": [
-    "BA 439",
-    "BA 7"
+    "AY 1392",
+    "AY 73"
+   ]
+  },
+  {
+   "price": 1309,
+   "airlines": [
+    "Air China"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 14:15",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 12:25",
+   "duration_min": 910,
+   "layovers": [
+    "PEK"
+   ],
+   "flight_numbers": [
+    "CA 966",
+    "CA 181"
+   ]
+  },
+  {
+   "price": 1315,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 11:00",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1145,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1394",
+    "AY 73"
    ]
   },
   {
@@ -254,25 +311,6 @@
    ]
   },
   {
-   "price": 1378,
-   "airlines": [
-    "Emirates"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 22:20",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 22:20",
-   "duration_min": 1020,
-   "layovers": [
-    "DXB"
-   ],
-   "flight_numbers": [
-    "EK 48",
-    "EK 312"
-   ]
-  },
-  {
    "price": 1386,
    "airlines": [
     "Scandinavian Airlines"
@@ -292,25 +330,6 @@
    ]
   },
   {
-   "price": 1393,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 11:55",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1090,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1302",
-    "AY 73"
-   ]
-  },
-  {
    "price": 1634,
    "airlines": [
     "Lufthansa"
@@ -327,7 +346,7 @@
    ]
   },
   {
-   "price": 1678,
+   "price": 1679,
    "airlines": [
     "KLM"
    ],
@@ -359,23 +378,7 @@
    ]
   },
   {
-   "price": 1900,
-   "airlines": [
-    "Lufthansa"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 14:10",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 09:45",
-   "duration_min": 755,
-   "layovers": [],
-   "flight_numbers": [
-    "LH 716"
-   ]
-  },
-  {
-   "price": 1900,
+   "price": 1883,
    "airlines": [
     "ANA"
    ],
@@ -389,8 +392,24 @@
    "flight_numbers": [
     "NH 224"
    ]
+  },
+  {
+   "price": 2100,
+   "airlines": [
+    "Lufthansa"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 14:10",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 09:45",
+   "duration_min": 755,
+   "layovers": [],
+   "flight_numbers": [
+    "LH 716"
+   ]
   }
  ],
- "excluded_self_transfer": 1,
+ "excluded_self_transfer": 2,
  "price_insights": {}
 }
