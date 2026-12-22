@@ -1,5 +1,5 @@
 {
- "t": "2026-12-22T16:41:47+00:00",
+ "t": "2026-12-22T22:59:25+00:00",
  "config": {
   "from": [
    "FRA",
@@ -200,7 +200,7 @@
    ]
   },
   {
-   "price": 1302,
+   "price": 1301,
    "airlines": [
     "Finnair"
    ],
@@ -273,25 +273,6 @@
    ]
   },
   {
-   "price": 1386,
-   "airlines": [
-    "Scandinavian Airlines"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 10:25",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 07:55",
-   "duration_min": 870,
-   "layovers": [
-    "CPH"
-   ],
-   "flight_numbers": [
-    "SK 552",
-    "SK 983"
-   ]
-  },
-  {
    "price": 1391,
    "airlines": [
     "Finnair"
@@ -308,6 +289,25 @@
    "flight_numbers": [
     "AY 1302",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1426,
+   "airlines": [
+    "Scandinavian Airlines"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 10:25",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:55",
+   "duration_min": 870,
+   "layovers": [
+    "CPH"
+   ],
+   "flight_numbers": [
+    "SK 552",
+    "SK 983"
    ]
   },
   {
