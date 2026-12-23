@@ -1,5 +1,5 @@
 {
- "t": "2026-12-22T22:59:25+00:00",
+ "t": "2026-12-23T05:54:07+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1062,
+  "price": 1070,
   "airlines": [
    "Air Astana"
   ],
@@ -58,7 +58,7 @@
   ]
  },
  "home": {
-  "price": 1062,
+  "price": 1070,
   "airlines": [
    "Air Astana"
   ],
@@ -96,7 +96,7 @@
  },
  "flights": [
   {
-   "price": 1062,
+   "price": 1070,
    "airlines": [
     "Air Astana"
    ],
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "price": 1062,
+   "price": 1070,
    "airlines": [
     "Air Astana"
    ],
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "price": 1062,
+   "price": 1070,
    "airlines": [
     "Air Astana"
    ],
@@ -159,7 +159,7 @@
    ]
   },
   {
-   "price": 1135,
+   "price": 1123,
    "airlines": [
     "China Southern"
    ],
@@ -238,6 +238,25 @@
    ]
   },
   {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 21:15",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 22:20",
+   "duration_min": 1085,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 58",
+    "EK 312"
+   ]
+  },
+  {
    "price": 1321,
    "airlines": [
     "JAL"
@@ -273,26 +292,7 @@
    ]
   },
   {
-   "price": 1391,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 11:55",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1090,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1302",
-    "AY 73"
-   ]
-  },
-  {
-   "price": 1426,
+   "price": 1384,
    "airlines": [
     "Scandinavian Airlines"
    ],
@@ -308,6 +308,25 @@
    "flight_numbers": [
     "SK 552",
     "SK 983"
+   ]
+  },
+  {
+   "price": 1394,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:55",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1090,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1302",
+    "AY 73"
    ]
   },
   {
