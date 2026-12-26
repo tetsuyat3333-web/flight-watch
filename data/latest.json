@@ -1,5 +1,5 @@
 {
- "t": "2026-12-26T09:49:54+00:00",
+ "t": "2026-12-26T17:38:31+00:00",
  "config": {
   "from": [
    "FRA",
@@ -178,26 +178,7 @@
    ]
   },
   {
-   "price": 1280,
-   "airlines": [
-    "Qatar Airways"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 15:25",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 23:55",
-   "duration_min": 1530,
-   "layovers": [
-    "DOH"
-   ],
-   "flight_numbers": [
-    "QR 86",
-    "QR 812"
-   ]
-  },
-  {
-   "price": 1288,
+   "price": 1170,
    "airlines": [
     "Finnair"
    ],
