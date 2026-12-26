@@ -1,5 +1,5 @@
 {
- "t": "2026-12-25T18:40:59+00:00",
+ "t": "2026-12-26T01:07:13+00:00",
  "config": {
   "from": [
    "FRA",
@@ -42,7 +42,7 @@
   ]
  },
  "nonstop": {
-  "price": 1233,
+  "price": 1321,
   "airlines": [
    "JAL"
   ],
@@ -79,7 +79,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1233,
+  "price": 1321,
   "airlines": [
    "JAL"
   ],
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "price": 1221,
+   "price": 1258,
    "airlines": [
     "Finnair"
    ],
@@ -197,57 +197,22 @@
    ]
   },
   {
-   "price": 1232,
+   "price": 1319,
    "airlines": [
-    "Air China"
+    "Emirates"
    ],
    "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 19:50",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 17:30",
-   "duration_min": 880,
-   "layovers": [
-    "PEK"
-   ],
-   "flight_numbers": [
-    "CA 932",
-    "CA 167"
-   ]
-  },
-  {
-   "price": 1233,
-   "airlines": [
-    "JAL"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:10",
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
    "arr_airport": "NRT",
-   "arr_time": "2027-07-26 16:15",
-   "duration_min": 785,
-   "layovers": [],
-   "flight_numbers": [
-    "JL 408"
-   ]
-  },
-  {
-   "price": 1279,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 11:30",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1115,
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
    "layovers": [
-    "HEL"
+    "DXB"
    ],
    "flight_numbers": [
-    "AY 1412",
-    "AY 73"
+    "EK 56",
+    "EK 318"
    ]
   },
   {
@@ -267,6 +232,22 @@
    "flight_numbers": [
     "EK 58",
     "EK 312"
+   ]
+  },
+  {
+   "price": 1321,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
    ]
   },
   {
@@ -324,7 +305,7 @@
    ]
   },
   {
-   "price": 1645,
+   "price": 1644,
    "airlines": [
     "KLM"
    ],
