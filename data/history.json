@@ -6062,5 +6062,80 @@
   },
   "price_level": null,
   "typical_range": null
+ },
+ {
+  "t": "2026-12-26T21:44:12+00:00",
+  "best": {
+   "price": 1107,
+   "airlines": [
+    "Air India"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:20",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-27 04:55",
+   "duration_min": 1535,
+   "layovers": [
+    "BOM"
+   ],
+   "flight_numbers": [
+    "AI 2028",
+    "AI 356"
+   ]
+  },
+  "nonstop": {
+   "price": 1232,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "home": {
+   "price": 1107,
+   "airlines": [
+    "Air India"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:20",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-27 04:55",
+   "duration_min": 1535,
+   "layovers": [
+    "BOM"
+   ],
+   "flight_numbers": [
+    "AI 2028",
+    "AI 356"
+   ]
+  },
+  "home_nonstop": {
+   "price": 1232,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  "price_level": null,
+  "typical_range": null
  }
 ]
