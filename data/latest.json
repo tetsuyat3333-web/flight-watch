@@ -1,5 +1,5 @@
 {
- "t": "2026-12-26T01:07:13+00:00",
+ "t": "2026-12-26T09:49:54+00:00",
  "config": {
   "from": [
    "FRA",
@@ -178,7 +178,26 @@
    ]
   },
   {
-   "price": 1258,
+   "price": 1280,
+   "airlines": [
+    "Qatar Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 23:55",
+   "duration_min": 1530,
+   "layovers": [
+    "DOH"
+   ],
+   "flight_numbers": [
+    "QR 86",
+    "QR 812"
+   ]
+  },
+  {
+   "price": 1288,
    "airlines": [
     "Finnair"
    ],
@@ -194,6 +213,25 @@
    "flight_numbers": [
     "AY 1392",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1304,
+   "airlines": [
+    "Scandinavian Airlines"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 10:25",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:55",
+   "duration_min": 870,
+   "layovers": [
+    "CPH"
+   ],
+   "flight_numbers": [
+    "SK 552",
+    "SK 983"
    ]
   },
   {
@@ -267,25 +305,6 @@
    "flight_numbers": [
     "AY 1302",
     "AY 73"
-   ]
-  },
-  {
-   "price": 1372,
-   "airlines": [
-    "Scandinavian Airlines"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 10:25",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 07:55",
-   "duration_min": 870,
-   "layovers": [
-    "CPH"
-   ],
-   "flight_numbers": [
-    "SK 552",
-    "SK 983"
    ]
   },
   {
