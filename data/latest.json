@@ -1,5 +1,5 @@
 {
- "t": "2026-12-27T13:05:40+00:00",
+ "t": "2026-12-27T19:41:38+00:00",
  "config": {
   "from": [
    "FRA",
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "price": 1170,
+   "price": 1185,
    "airlines": [
     "Finnair"
    ],
@@ -213,25 +213,6 @@
    "flight_numbers": [
     "SK 552",
     "SK 983"
-   ]
-  },
-  {
-   "price": 1315,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 11:00",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1145,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1394",
-    "AY 73"
    ]
   },
   {
@@ -289,6 +270,25 @@
    ]
   },
   {
+   "price": 1323,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 11:00",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1145,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1394",
+    "AY 73"
+   ]
+  },
+  {
    "price": 1333,
    "airlines": [
     "Finnair"
@@ -305,6 +305,25 @@
    "flight_numbers": [
     "AY 1412",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1336,
+   "airlines": [
+    "British Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 07:20",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:00",
+   "duration_min": 1000,
+   "layovers": [
+    "LHR"
+   ],
+   "flight_numbers": [
+    "BA 925",
+    "BA 7"
    ]
   },
   {
