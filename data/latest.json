@@ -1,5 +1,5 @@
 {
- "t": "2026-12-26T21:44:12+00:00",
+ "t": "2026-12-27T05:36:48+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,26 +21,28 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1107,
+  "price": 1121,
   "airlines": [
-   "Air India"
+   "Air Astana"
   ],
-  "stops": 1,
+  "stops": 2,
   "dep_airport": "FRA",
-  "dep_time": "2027-07-25 20:20",
-  "arr_airport": "HND",
-  "arr_time": "2027-07-27 04:55",
-  "duration_min": 1535,
+  "dep_time": "2027-07-25 18:30",
+  "arr_airport": "NRT",
+  "arr_time": "2027-07-27 09:25",
+  "duration_min": 1915,
   "layovers": [
-   "BOM"
+   "NQZ",
+   "ALA"
   ],
   "flight_numbers": [
-   "AI 2028",
-   "AI 356"
+   "KC 922",
+   "KC 652",
+   "KC 171"
   ]
  },
  "nonstop": {
-  "price": 1232,
+  "price": 1321,
   "airlines": [
    "JAL"
   ],
@@ -56,26 +58,28 @@
   ]
  },
  "home": {
-  "price": 1107,
+  "price": 1121,
   "airlines": [
-   "Air India"
+   "Air Astana"
   ],
-  "stops": 1,
+  "stops": 2,
   "dep_airport": "FRA",
-  "dep_time": "2027-07-25 20:20",
-  "arr_airport": "HND",
-  "arr_time": "2027-07-27 04:55",
-  "duration_min": 1535,
+  "dep_time": "2027-07-25 18:30",
+  "arr_airport": "NRT",
+  "arr_time": "2027-07-27 09:25",
+  "duration_min": 1915,
   "layovers": [
-   "BOM"
+   "NQZ",
+   "ALA"
   ],
   "flight_numbers": [
-   "AI 2028",
-   "AI 356"
+   "KC 922",
+   "KC 652",
+   "KC 171"
   ]
  },
  "home_nonstop": {
-  "price": 1232,
+  "price": 1321,
   "airlines": [
    "JAL"
   ],
@@ -91,25 +95,6 @@
   ]
  },
  "flights": [
-  {
-   "price": 1107,
-   "airlines": [
-    "Air India"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:20",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-27 04:55",
-   "duration_min": 1535,
-   "layovers": [
-    "BOM"
-   ],
-   "flight_numbers": [
-    "AI 2028",
-    "AI 356"
-   ]
-  },
   {
    "price": 1121,
    "airlines": [
@@ -212,41 +197,6 @@
    ]
   },
   {
-   "price": 1232,
-   "airlines": [
-    "JAL"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:10",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 16:15",
-   "duration_min": 785,
-   "layovers": [],
-   "flight_numbers": [
-    "JL 408"
-   ]
-  },
-  {
-   "price": 1281,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 11:30",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1115,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1412",
-    "AY 73"
-   ]
-  },
-  {
    "price": 1304,
    "airlines": [
     "Scandinavian Airlines"
@@ -263,6 +213,44 @@
    "flight_numbers": [
     "SK 552",
     "SK 983"
+   ]
+  },
+  {
+   "price": 1315,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 11:00",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1145,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1394",
+    "AY 73"
+   ]
+  },
+  {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 56",
+    "EK 318"
    ]
   },
   {
@@ -285,7 +273,42 @@
    ]
   },
   {
-   "price": 1364,
+   "price": 1321,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
+   ]
+  },
+  {
+   "price": 1333,
+   "airlines": [
+    "Finnair"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:30",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:05",
+   "duration_min": 1115,
+   "layovers": [
+    "HEL"
+   ],
+   "flight_numbers": [
+    "AY 1412",
+    "AY 73"
+   ]
+  },
+  {
+   "price": 1352,
    "airlines": [
     "Finnair"
    ],
