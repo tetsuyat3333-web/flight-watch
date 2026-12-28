@@ -1,5 +1,5 @@
 {
- "t": "2026-12-27T19:41:38+00:00",
+ "t": "2026-12-28T01:00:07+00:00",
  "config": {
   "from": [
    "FRA",
@@ -42,7 +42,7 @@
   ]
  },
  "nonstop": {
-  "price": 1321,
+  "price": 1296,
   "airlines": [
    "JAL"
   ],
@@ -79,7 +79,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1321,
+  "price": 1296,
   "airlines": [
    "JAL"
   ],
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "price": 1185,
+   "price": 1245,
    "airlines": [
     "Finnair"
    ],
@@ -194,6 +194,22 @@
    "flight_numbers": [
     "AY 1392",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1296,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
    ]
   },
   {
@@ -222,25 +238,6 @@
    ],
    "stops": 1,
    "dep_airport": "DUS",
-   "dep_time": "2027-07-25 15:25",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 17:35",
-   "duration_min": 1150,
-   "layovers": [
-    "DXB"
-   ],
-   "flight_numbers": [
-    "EK 56",
-    "EK 318"
-   ]
-  },
-  {
-   "price": 1319,
-   "airlines": [
-    "Emirates"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
    "dep_time": "2027-07-25 21:15",
    "arr_airport": "HND",
    "arr_time": "2027-07-26 22:20",
@@ -254,42 +251,7 @@
    ]
   },
   {
-   "price": 1321,
-   "airlines": [
-    "JAL"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:10",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 16:15",
-   "duration_min": 785,
-   "layovers": [],
-   "flight_numbers": [
-    "JL 408"
-   ]
-  },
-  {
-   "price": 1323,
-   "airlines": [
-    "Finnair"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 11:00",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:05",
-   "duration_min": 1145,
-   "layovers": [
-    "HEL"
-   ],
-   "flight_numbers": [
-    "AY 1394",
-    "AY 73"
-   ]
-  },
-  {
-   "price": 1333,
+   "price": 1329,
    "airlines": [
     "Finnair"
    ],
@@ -327,7 +289,7 @@
    ]
   },
   {
-   "price": 1356,
+   "price": 1362,
    "airlines": [
     "Finnair"
    ],
@@ -362,7 +324,7 @@
    ]
   },
   {
-   "price": 1644,
+   "price": 1652,
    "airlines": [
     "KLM"
    ],
