@@ -1,5 +1,5 @@
 {
- "t": "2026-12-30T06:10:35+00:00",
+ "t": "2026-12-30T14:12:10+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1071,
+  "price": 994,
   "airlines": [
    "Air Astana"
   ],
@@ -42,7 +42,7 @@
   ]
  },
  "nonstop": {
-  "price": 1371,
+  "price": 1396,
   "airlines": [
    "JAL"
   ],
@@ -58,7 +58,7 @@
   ]
  },
  "home": {
-  "price": 1071,
+  "price": 994,
   "airlines": [
    "Air Astana"
   ],
@@ -79,7 +79,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1371,
+  "price": 1396,
   "airlines": [
    "JAL"
   ],
@@ -96,7 +96,7 @@
  },
  "flights": [
   {
-   "price": 1071,
+   "price": 994,
    "airlines": [
     "Air Astana"
    ],
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "price": 1071,
+   "price": 994,
    "airlines": [
     "Air Astana"
    ],
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "price": 1071,
+   "price": 994,
    "airlines": [
     "Air Astana"
    ],
@@ -165,16 +165,35 @@
    ],
    "stops": 1,
    "dep_airport": "AMS",
-   "dep_time": "2027-07-25 21:40",
+   "dep_time": "2027-07-25 13:20",
    "arr_airport": "HND",
-   "arr_time": "2027-07-27 14:00",
-   "duration_min": 2000,
+   "arr_time": "2027-07-26 14:20",
+   "duration_min": 1080,
    "layovers": [
-    "PKX"
+    "CAN"
    ],
    "flight_numbers": [
-    "CZ 346",
-    "CZ 647"
+    "CZ 308",
+    "CZ 385"
+   ]
+  },
+  {
+   "price": 1200,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 13:20",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:40",
+   "duration_min": 1040,
+   "layovers": [
+    "CAN"
+   ],
+   "flight_numbers": [
+    "CZ 308",
+    "CZ 8101"
    ]
   },
   {
@@ -292,7 +311,7 @@
    ]
   },
   {
-   "price": 1371,
+   "price": 1396,
    "airlines": [
     "JAL"
    ],
@@ -308,7 +327,7 @@
    ]
   },
   {
-   "price": 1637,
+   "price": 1634,
    "airlines": [
     "Lufthansa"
    ],
