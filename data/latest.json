@@ -1,5 +1,5 @@
 {
- "t": "2026-12-29T23:30:25+00:00",
+ "t": "2026-12-30T06:10:35+00:00",
  "config": {
   "from": [
    "FRA",
@@ -42,7 +42,7 @@
   ]
  },
  "nonstop": {
-  "price": 1321,
+  "price": 1371,
   "airlines": [
    "JAL"
   ],
@@ -79,7 +79,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1321,
+  "price": 1371,
   "airlines": [
    "JAL"
   ],
@@ -273,23 +273,7 @@
    ]
   },
   {
-   "price": 1321,
-   "airlines": [
-    "JAL"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:10",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 16:15",
-   "duration_min": 785,
-   "layovers": [],
-   "flight_numbers": [
-    "JL 408"
-   ]
-  },
-  {
-   "price": 1331,
+   "price": 1330,
    "airlines": [
     "Finnair"
    ],
@@ -305,6 +289,22 @@
    "flight_numbers": [
     "AY 1412",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1371,
+   "airlines": [
+    "JAL"
+   ],
+   "stops": 0,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 20:10",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 16:15",
+   "duration_min": 785,
+   "layovers": [],
+   "flight_numbers": [
+    "JL 408"
    ]
   },
   {
