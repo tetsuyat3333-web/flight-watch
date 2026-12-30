@@ -1,5 +1,5 @@
 {
- "t": "2026-12-30T14:12:10+00:00",
+ "t": "2026-12-30T21:17:57+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 994,
+  "price": 1121,
   "airlines": [
    "Air Astana"
   ],
@@ -42,7 +42,7 @@
   ]
  },
  "nonstop": {
-  "price": 1396,
+  "price": 1371,
   "airlines": [
    "JAL"
   ],
@@ -58,7 +58,7 @@
   ]
  },
  "home": {
-  "price": 994,
+  "price": 1121,
   "airlines": [
    "Air Astana"
   ],
@@ -79,7 +79,7 @@
   ]
  },
  "home_nonstop": {
-  "price": 1396,
+  "price": 1371,
   "airlines": [
    "JAL"
   ],
@@ -96,7 +96,7 @@
  },
  "flights": [
   {
-   "price": 994,
+   "price": 1121,
    "airlines": [
     "Air Astana"
    ],
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "price": 994,
+   "price": 1121,
    "airlines": [
     "Air Astana"
    ],
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "price": 994,
+   "price": 1121,
    "airlines": [
     "Air Astana"
    ],
@@ -240,25 +240,6 @@
     "Emirates"
    ],
    "stops": 1,
-   "dep_airport": "DUS",
-   "dep_time": "2027-07-25 15:25",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 17:35",
-   "duration_min": 1150,
-   "layovers": [
-    "DXB"
-   ],
-   "flight_numbers": [
-    "EK 56",
-    "EK 318"
-   ]
-  },
-  {
-   "price": 1319,
-   "airlines": [
-    "Emirates"
-   ],
-   "stops": 1,
    "dep_airport": "FRA",
    "dep_time": "2027-07-25 11:00",
    "arr_airport": "NRT",
@@ -311,7 +292,7 @@
    ]
   },
   {
-   "price": 1396,
+   "price": 1371,
    "airlines": [
     "JAL"
    ],
