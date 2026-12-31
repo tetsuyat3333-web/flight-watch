@@ -1,5 +1,5 @@
 {
- "t": "2026-12-31T06:09:34+00:00",
+ "t": "2026-12-31T14:24:26+00:00",
  "config": {
   "from": [
    "FRA",
@@ -178,22 +178,22 @@
    ]
   },
   {
-   "price": 1200,
+   "price": 1240,
    "airlines": [
-    "China Southern"
+    "Cathay Pacific"
    ],
    "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 13:20",
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 13:40",
    "arr_airport": "NRT",
    "arr_time": "2027-07-26 13:40",
-   "duration_min": 1040,
+   "duration_min": 1020,
    "layovers": [
-    "CAN"
+    "HKG"
    ],
    "flight_numbers": [
-    "CZ 308",
-    "CZ 8101"
+    "CX 288",
+    "CX 526"
    ]
   },
   {
@@ -216,22 +216,41 @@
    ]
   },
   {
-   "price": 1300,
+   "price": 1284,
    "airlines": [
-    "British Airways"
+    "Qatar Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 19:10",
+   "duration_min": 1245,
+   "layovers": [
+    "DOH"
+   ],
+   "flight_numbers": [
+    "QR 86",
+    "QR 806"
+   ]
+  },
+  {
+   "price": 1303,
+   "airlines": [
+    "China Southern"
    ],
    "stops": 1,
    "dep_airport": "AMS",
-   "dep_time": "2027-07-25 11:35",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 10:55",
-   "duration_min": 980,
+   "dep_time": "2027-07-25 13:20",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:40",
+   "duration_min": 1040,
    "layovers": [
-    "LHR"
+    "CAN"
    ],
    "flight_numbers": [
-    "BA 431",
-    "BA 5"
+    "CZ 308",
+    "CZ 8101"
    ]
   },
   {
@@ -251,6 +270,63 @@
    "flight_numbers": [
     "SK 552",
     "SK 983"
+   ]
+  },
+  {
+   "price": 1310,
+   "airlines": [
+    "British Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:35",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 10:55",
+   "duration_min": 980,
+   "layovers": [
+    "LHR"
+   ],
+   "flight_numbers": [
+    "BA 431",
+    "BA 5"
+   ]
+  },
+  {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 56",
+    "EK 318"
+   ]
+  },
+  {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:00",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:30",
+   "duration_min": 1170,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 44",
+    "EK 320"
    ]
   },
   {
@@ -292,6 +368,63 @@
    ]
   },
   {
+   "price": 1336,
+   "airlines": [
+    "Qatar Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 09:35",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 12:55",
+   "duration_min": 1220,
+   "layovers": [
+    "DOH"
+   ],
+   "flight_numbers": [
+    "QR 70",
+    "QR 808"
+   ]
+  },
+  {
+   "price": 1336,
+   "airlines": [
+    "Qatar Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 17:15",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 19:10",
+   "duration_min": 1135,
+   "layovers": [
+    "DOH"
+   ],
+   "flight_numbers": [
+    "QR 68",
+    "QR 806"
+   ]
+  },
+  {
+   "price": 1336,
+   "airlines": [
+    "British Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 07:20",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:00",
+   "duration_min": 1000,
+   "layovers": [
+    "LHR"
+   ],
+   "flight_numbers": [
+    "BA 925",
+    "BA 7"
+   ]
+  },
+  {
    "price": 1396,
    "airlines": [
     "JAL"
@@ -308,6 +441,25 @@
    ]
   },
   {
+   "price": 1470,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:30",
+   "duration_min": 1145,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 146",
+    "EK 320"
+   ]
+  },
+  {
    "price": 1634,
    "airlines": [
     "Lufthansa"
@@ -321,70 +473,6 @@
    "layovers": [],
    "flight_numbers": [
     "LH 710"
-   ]
-  },
-  {
-   "price": 1652,
-   "airlines": [
-    "KLM"
-   ],
-   "stops": 0,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 14:00",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 10:25",
-   "duration_min": 805,
-   "layovers": [],
-   "flight_numbers": [
-    "KL 861"
-   ]
-  },
-  {
-   "price": 1854,
-   "airlines": [
-    "ANA"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 12:10",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 08:10",
-   "duration_min": 780,
-   "layovers": [],
-   "flight_numbers": [
-    "NH 204"
-   ]
-  },
-  {
-   "price": 1900,
-   "airlines": [
-    "Lufthansa"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 14:10",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 09:45",
-   "duration_min": 755,
-   "layovers": [],
-   "flight_numbers": [
-    "LH 716"
-   ]
-  },
-  {
-   "price": 1900,
-   "airlines": [
-    "ANA"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:45",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 16:55",
-   "duration_min": 790,
-   "layovers": [],
-   "flight_numbers": [
-    "NH 224"
    ]
   }
  ],
