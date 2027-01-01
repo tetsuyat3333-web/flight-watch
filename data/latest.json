@@ -1,5 +1,5 @@
 {
- "t": "2027-01-01T17:20:08+00:00",
+ "t": "2027-01-01T23:31:42+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1124,
+  "price": 1125,
   "airlines": [
    "Air Astana"
   ],
@@ -58,7 +58,7 @@
   ]
  },
  "home": {
-  "price": 1124,
+  "price": 1125,
   "airlines": [
    "Air Astana"
   ],
@@ -96,7 +96,7 @@
  },
  "flights": [
   {
-   "price": 1124,
+   "price": 1125,
    "airlines": [
     "Air Astana"
    ],
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "price": 1124,
+   "price": 1125,
    "airlines": [
     "Air Astana"
    ],
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "price": 1124,
+   "price": 1125,
    "airlines": [
     "Air Astana"
    ],
@@ -159,7 +159,7 @@
    ]
   },
   {
-   "price": 1125,
+   "price": 1126,
    "airlines": [
     "China Southern"
    ],
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "price": 1178,
+   "price": 1179,
    "airlines": [
     "Cathay Pacific"
    ],
@@ -197,7 +197,7 @@
    ]
   },
   {
-   "price": 1201,
+   "price": 1202,
    "airlines": [
     "China Southern"
    ],
@@ -254,26 +254,7 @@
    ]
   },
   {
-   "price": 1304,
-   "airlines": [
-    "Scandinavian Airlines"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 10:25",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 07:55",
-   "duration_min": 870,
-   "layovers": [
-    "CPH"
-   ],
-   "flight_numbers": [
-    "SK 552",
-    "SK 983"
-   ]
-  },
-  {
-   "price": 1319,
+   "price": 1320,
    "airlines": [
     "Emirates"
    ],
@@ -292,7 +273,7 @@
    ]
   },
   {
-   "price": 1319,
+   "price": 1320,
    "airlines": [
     "Emirates"
    ],
@@ -349,6 +330,25 @@
    ]
   },
   {
+   "price": 1322,
+   "airlines": [
+    "British Airways"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 11:35",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 10:55",
+   "duration_min": 980,
+   "layovers": [
+    "LHR"
+   ],
+   "flight_numbers": [
+    "BA 431",
+    "BA 5"
+   ]
+  },
+  {
    "price": 1329,
    "airlines": [
     "Finnair"
@@ -365,6 +365,25 @@
    "flight_numbers": [
     "AY 1412",
     "AY 73"
+   ]
+  },
+  {
+   "price": 1344,
+   "airlines": [
+    "Scandinavian Airlines"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 10:25",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 07:55",
+   "duration_min": 870,
+   "layovers": [
+    "CPH"
+   ],
+   "flight_numbers": [
+    "SK 552",
+    "SK 983"
    ]
   },
   {
@@ -445,22 +464,6 @@
    "layovers": [],
    "flight_numbers": [
     "LH 716"
-   ]
-  },
-  {
-   "price": 1900,
-   "airlines": [
-    "ANA"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:45",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 16:55",
-   "duration_min": 790,
-   "layovers": [],
-   "flight_numbers": [
-    "NH 224"
    ]
   }
  ],
