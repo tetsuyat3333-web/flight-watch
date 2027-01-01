@@ -1,5 +1,5 @@
 {
- "t": "2026-12-31T21:22:07+00:00",
+ "t": "2027-01-01T06:44:00+00:00",
  "config": {
   "from": [
    "FRA",
@@ -21,7 +21,7 @@
   "notify_endpoint": "https://zvkuyajajvoqbvvfphpl.supabase.co/functions/v1/fw?action=notify"
  },
  "best": {
-  "price": 1123,
+  "price": 1124,
   "airlines": [
    "Air Astana"
   ],
@@ -58,7 +58,7 @@
   ]
  },
  "home": {
-  "price": 1123,
+  "price": 1124,
   "airlines": [
    "Air Astana"
   ],
@@ -96,7 +96,7 @@
  },
  "flights": [
   {
-   "price": 1123,
+   "price": 1124,
    "airlines": [
     "Air Astana"
    ],
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "price": 1123,
+   "price": 1124,
    "airlines": [
     "Air Astana"
    ],
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "price": 1123,
+   "price": 1124,
    "airlines": [
     "Air Astana"
    ],
@@ -159,7 +159,7 @@
    ]
   },
   {
-   "price": 1124,
+   "price": 1125,
    "airlines": [
     "China Southern"
    ],
@@ -167,18 +167,18 @@
    "dep_airport": "AMS",
    "dep_time": "2027-07-25 13:20",
    "arr_airport": "HND",
-   "arr_time": "2027-07-26 14:20",
-   "duration_min": 1080,
+   "arr_time": "2027-07-26 19:55",
+   "duration_min": 1415,
    "layovers": [
     "CAN"
    ],
    "flight_numbers": [
     "CZ 308",
-    "CZ 385"
+    "CZ 3085"
    ]
   },
   {
-   "price": 1240,
+   "price": 1178,
    "airlines": [
     "Cathay Pacific"
    ],
@@ -194,6 +194,25 @@
    "flight_numbers": [
     "CX 288",
     "CX 526"
+   ]
+  },
+  {
+   "price": 1201,
+   "airlines": [
+    "China Southern"
+   ],
+   "stops": 1,
+   "dep_airport": "AMS",
+   "dep_time": "2027-07-25 13:20",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 14:20",
+   "duration_min": 1080,
+   "layovers": [
+    "CAN"
+   ],
+   "flight_numbers": [
+    "CZ 308",
+    "CZ 385"
    ]
   },
   {
@@ -216,7 +235,7 @@
    ]
   },
   {
-   "price": 1281,
+   "price": 1244,
    "airlines": [
     "Turkish Airlines"
    ],
@@ -232,25 +251,6 @@
    "flight_numbers": [
     "TK 1594",
     "TK 300"
-   ]
-  },
-  {
-   "price": 1303,
-   "airlines": [
-    "China Southern"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 13:20",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 13:40",
-   "duration_min": 1040,
-   "layovers": [
-    "CAN"
-   ],
-   "flight_numbers": [
-    "CZ 308",
-    "CZ 8101"
    ]
   },
   {
@@ -273,26 +273,83 @@
    ]
   },
   {
-   "price": 1308,
+   "price": 1304,
    "airlines": [
-    "British Airways"
+    "China Southern"
    ],
    "stops": 1,
    "dep_airport": "AMS",
-   "dep_time": "2027-07-25 11:35",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 10:55",
-   "duration_min": 980,
+   "dep_time": "2027-07-25 13:20",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:40",
+   "duration_min": 1040,
    "layovers": [
-    "LHR"
+    "CAN"
    ],
    "flight_numbers": [
-    "BA 431",
-    "BA 5"
+    "CZ 308",
+    "CZ 8101"
    ]
   },
   {
    "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 56",
+    "EK 318"
+   ]
+  },
+  {
+   "price": 1319,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 21:15",
+   "arr_airport": "HND",
+   "arr_time": "2027-07-26 22:20",
+   "duration_min": 1085,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 58",
+    "EK 312"
+   ]
+  },
+  {
+   "price": 1320,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 11:00",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 13:30",
+   "duration_min": 1170,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 44",
+    "EK 320"
+   ]
+  },
+  {
+   "price": 1320,
    "airlines": [
     "Emirates"
    ],
@@ -311,7 +368,7 @@
    ]
   },
   {
-   "price": 1325,
+   "price": 1329,
    "airlines": [
     "Finnair"
    ],
@@ -362,7 +419,7 @@
    ]
   },
   {
-   "price": 1652,
+   "price": 1665,
    "airlines": [
     "KLM"
    ],
@@ -407,22 +464,6 @@
    "layovers": [],
    "flight_numbers": [
     "LH 716"
-   ]
-  },
-  {
-   "price": 1900,
-   "airlines": [
-    "ANA"
-   ],
-   "stops": 0,
-   "dep_airport": "FRA",
-   "dep_time": "2027-07-25 20:45",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 16:55",
-   "duration_min": 790,
-   "layovers": [],
-   "flight_numbers": [
-    "NH 224"
    ]
   }
  ],
