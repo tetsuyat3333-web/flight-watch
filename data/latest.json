@@ -1,5 +1,5 @@
 {
- "t": "2027-01-02T05:59:26+00:00",
+ "t": "2027-01-02T13:34:40+00:00",
  "config": {
   "from": [
    "FRA",
@@ -317,25 +317,6 @@
    ],
    "stops": 1,
    "dep_airport": "DUS",
-   "dep_time": "2027-07-25 15:25",
-   "arr_airport": "NRT",
-   "arr_time": "2027-07-26 17:35",
-   "duration_min": 1150,
-   "layovers": [
-    "DXB"
-   ],
-   "flight_numbers": [
-    "EK 56",
-    "EK 318"
-   ]
-  },
-  {
-   "price": 1320,
-   "airlines": [
-    "Emirates"
-   ],
-   "stops": 1,
-   "dep_airport": "DUS",
    "dep_time": "2027-07-25 21:15",
    "arr_airport": "HND",
    "arr_time": "2027-07-26 22:20",
@@ -365,6 +346,25 @@
    "flight_numbers": [
     "EK 44",
     "EK 320"
+   ]
+  },
+  {
+   "price": 1320,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "FRA",
+   "dep_time": "2027-07-25 15:15",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1160,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 46",
+    "EK 318"
    ]
   },
   {
@@ -425,6 +425,25 @@
    ]
   },
   {
+   "price": 1380,
+   "airlines": [
+    "Emirates"
+   ],
+   "stops": 1,
+   "dep_airport": "DUS",
+   "dep_time": "2027-07-25 15:25",
+   "arr_airport": "NRT",
+   "arr_time": "2027-07-26 17:35",
+   "duration_min": 1150,
+   "layovers": [
+    "DXB"
+   ],
+   "flight_numbers": [
+    "EK 56",
+    "EK 318"
+   ]
+  },
+  {
    "price": 1396,
    "airlines": [
     "JAL"
@@ -457,25 +476,6 @@
    "flight_numbers": [
     "AY 1302",
     "AY 73"
-   ]
-  },
-  {
-   "price": 1414,
-   "airlines": [
-    "Scandinavian Airlines"
-   ],
-   "stops": 1,
-   "dep_airport": "AMS",
-   "dep_time": "2027-07-25 10:25",
-   "arr_airport": "HND",
-   "arr_time": "2027-07-26 07:55",
-   "duration_min": 870,
-   "layovers": [
-    "CPH"
-   ],
-   "flight_numbers": [
-    "SK 552",
-    "SK 983"
    ]
   }
  ],
